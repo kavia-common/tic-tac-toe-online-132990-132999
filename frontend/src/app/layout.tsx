@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Minimal Next.js App",
-  description: "Ultra-minimal Next.js application",
+  title: "Tic Tac Toe",
+  description: "Play Tic Tac Toe vs player or computer in the browser.",
+  applicationName: "Tic Tac Toe",
+  keywords: ["tic tac toe", "game", "nextjs", "board game", "AI"],
+  authors: [{ name: "Tic Tac Toe Online" }],
 };
 
 export default function RootLayout({
@@ -13,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body suppressHydrationWarning>
+      <body suppressHydrationWarning className="antialiased">
         {children}
       </body>
     </html>
